@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://o1lft1h7kw2o"]
+
+[ext_resource type="Script" uid="uid://dj53j4c3osn8" path="res://сцены/node_2d.gd" id="1_eyast"]
+
+[node name="Node2D" type="Node2D" unique_id=1468018611]
+script = ExtResource("1_eyast")
+
+[node name="Timer" type="Timer" parent="." unique_id=372039659]
+wait_time = 0.1

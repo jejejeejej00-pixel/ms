@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bw5q34jnph5br"]
+
+[ext_resource type="Script" uid="uid://cgolw84rxoggu" path="res://сцены/игровое_поле.gd" id="1_47o06"]
+[ext_resource type="Texture2D" uid="uid://dw2pjf4vw7pyn" path="res://icon.svg" id="2_jsv52"]
+
+[sub_resource type="TileSet" id="TileSet_g4v7s"]
+tile_size = Vector2i(50, 50)
+
+[node name="TileMapLayer" type="TileMapLayer" unique_id=586709399]
+tile_set = SubResource("TileSet_g4v7s")
+script = ExtResource("1_47o06")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1917591955]
+position = Vector2(143, 126)
+texture = ExtResource("2_jsv52")
